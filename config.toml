@@ -9,7 +9,6 @@ parallel-jobs = 1
 [YouTube-Reseam]
 app-name = "YouTube"
 patches-source = "Reseam/patches"
-cli-source = "MorpheApp/morphe-cli"
 rv-brand = "Reseam"
 build-mode = "apk"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
