@@ -8,8 +8,9 @@ parallel-jobs = 1
 
 [YouTube-Reseam]
 app-name = "YouTube"
-patches-source = "Reseam/patches"
+pkg-name = "com.google.android.youtube"
 rv-brand = "Reseam"
+module-prop-name = "youtube-reseam"
 build-mode = "apk"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 uptodown-dlurl = "https://youtube.en.uptodown.com/android"
