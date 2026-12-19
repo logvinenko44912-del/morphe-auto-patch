@@ -1,14 +1,11 @@
-GooglePhotos (arm64-v8a): 7.51.0.822217012  
-GooglePhotos (arm-v7a): 7.51.0.822217012  
-Music (arm64-v8a): 8.10.52  
-Music (arm-v7a): 8.10.52  
-YouTube: 20.14.43  
+YouTube-Reseam: 21.35.448  
 
-Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
-Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach root ReVanced YouTube and YT Music from Play Store  
+Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
+Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-CLI: j-hc/revanced-cli-5.0.0-all.jar  
-Patches: ReVanced/patches-5.44.0.rvp  
-[Changelog](https://github.com/ReVanced/revanced-patches/releases/tag/v5.44.0)  
+Patches: MorpheApp/morphe-patches/patches-2.6.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)
+
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    
