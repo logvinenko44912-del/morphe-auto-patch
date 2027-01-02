@@ -7,14 +7,12 @@ parallel-jobs = 1
 # you can use rvmm-config-gen to generate a config
 
 [Youtube-Morphe]
-apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
-uptodown-dlurl = "https://youtube.en.uptodown.com/android"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
+
+
+patches-source = "RAMiK4/rlx-patches"
 cli-source = "MorpheApp/morphe-cli"
-patches-source = "MorpheApp/morphe-patches"
-integrations-source = "anddea/revanced-integrations"
 rv-brand = "Morphe"
-patches-version = "dev"
+patches-version = "latest"
 included-patches = "'Hide Shorts dimming'"
 excluded-patches = """\
     'Ambient mode control' \
@@ -33,3 +31,6 @@ patcher-args = """\
     -e 'Settings for YouTube' -OinsertPosition=@string/pair_with_tv_key -OrvxSettingsLabel='Morphe Settings' \
     -e 'Theme' -OdarkThemeBackgroundColor=@android:color/black \
 """
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
